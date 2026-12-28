@@ -1,6 +1,6 @@
 {
-  "version": "2.13.1",
+  "version": "2.14.0",
   "minecraft": "1.21.11",
-  "sha256": "3228392a68ba261a3593166219af5361c2c980c3bc230374ae2f228b88089b19",
-  "signature": "dDDiIlI/0GdQXd8iiQ2vsdh+5G0jkxYpBq/HIV28EKUuhXn1+Ft7jLg9U3Xkxdt+Zhf5uOIyIfpAW62vivC/BA=="
+  "sha256": "55c6408dc2d984969097ca67a5acb68d546ee94dc44e5a3593a27ca2fd78d417",
+  "signature": "bn1PWoVHaB08zB9cJVpgMiTyZuaqd34XP6fe7Htuctsnn4twOrE9lJrTTahRS51z16eBJdq9kcosB5RXtf8XDg=="
 }
